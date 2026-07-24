@@ -13,9 +13,9 @@ Computer Science Engineering Student | MERN Stack Developer | Generative AI Enth
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech Computer Science Engineering Student
-- 💻 Learning MERN Stack and Generative AI
+- 💻 MERN Stack and Generative AI
 - 🤖 Exploring LLMs, LangChain, Hugging Face & RAG
-- 🚀 Aspiring Software Development Engineer (SDE)
+- 🚀 Software Development Engineer (SDE)
 
 ---
 
