@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Puru Kumar</h1>
 
 <h3 align="center">
-🚀 Computer Science Engineering Student | MERN Stack Developer | Generative AI Enthusiast
+Computer Science Engineering Student | MERN Stack Developer | Generative AI Enthusiast
 </h3>
 
 <p align="center">
@@ -13,80 +13,66 @@
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech Computer Science Engineering Student
-- 💻 Learning **MERN Stack** and **Generative AI**
-- 🤖 Exploring **LLMs, LangChain, Hugging Face & RAG**
-- 🌱 Currently building AI-powered web applications
-- 🚀 Goal: Become a Software Development Engineer (SDE)
+- 💻 Learning MERN Stack and Generative AI
+- 🤖 Exploring LLMs, LangChain, Hugging Face & RAG
+- 🚀 Aspiring Software Development Engineer (SDE)
 
 ---
 
-## 🛠 Tech Stack
+# 🛠 Tech Stack
 
-<p align="center">
+### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=cpp,js,python,html,css,react,nodejs,express,mongodb,mysql,git,github,docker,aws,vscode"/>
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,js,python,ts"/>
+</p>
+
+### Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind"/>
+</p>
+
+### Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi"/>
+</p>
+
+### Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase"/>
+</p>
+
+### AI / Machine Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow"/>
+</p>
+
+<p>
+
+Generative AI • LangChain • Hugging Face • RAG • Streamlit
 
 </p>
 
----
+### Cloud & Deployment
 
-## 🚀 Featured Projects
-
-### 🌦 Weather App
-JavaScript weather application using OpenWeather API.
-
-### ✅ Todo Application
-Task management application using Local Storage.
-
-### 🤖 AI Fake News Detector
-Machine Learning + NLP based fake news detection system.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=pupurukumar-arch&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pupurukumar-arch&layout=compact&theme=tokyonight"/>
-
+<p>
+<img src="https://skillicons.dev/icons?i=aws,docker"/>
 </p>
 
----
+### Tools
 
-## 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=pupurukumar-arch&theme=tokyonight"/>
-
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="left">
-
-<a href="https://www.linkedin.com/">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="mailto:your_email@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
 </p>
 
 ---
 
 <p align="center">
 
-<img src="https://komarev.com/ghpvc/?username=pupurukumar-arch&label=Profile%20Views&color=blue&style=for-the-badge"/>
-
-</p>
-
-<h3 align="center">
 ⭐ Thanks for visiting my profile ⭐
-</h3>
+
+</p>
