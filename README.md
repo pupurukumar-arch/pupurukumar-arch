@@ -1,21 +1,22 @@
 <h1 align="center">Hi 👋, I'm Puru Kumar</h1>
 
 <h3 align="center">
-Computer Science Engineering Student | MERN Stack Developer | Generative AI Enthusiast
+Software Developer | MERN Stack | Generative AI
 </h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=3BA55D&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;MERN+Stack+Developer;Learning+Generative+AI+%26+LLMs;Always+Building+Something+New+🚀" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1200&color=3BA55D&center=true&vCenter=true&width=700&lines=Software+Developer;MERN+Stack;Generative+AI;Full-Stack+Development;Artificial+Intelligence" />
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## 💻 About Me
 
-- 🎓 B.Tech Computer Science Engineering Student
-- 💻 MERN Stack and Generative AI
-- 🤖 Exploring LLMs, LangChain, Hugging Face & RAG
-- 🚀 Software Development Engineer (SDE)
+- Software Developer
+- MERN Stack
+- Generative AI
+- Large Language Models (LLMs)
+- Full-Stack Development
 
 ---
 
@@ -27,13 +28,13 @@ Computer Science Engineering Student | MERN Stack Developer | Generative AI Enth
 <img src="https://skillicons.dev/icons?i=cpp,js,python,ts"/>
 </p>
 
-### Frontend Development
+### Frontend
 
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,react,tailwind"/>
 </p>
 
-### Backend Development
+### Backend
 
 <p>
 <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi"/>
@@ -45,16 +46,14 @@ Computer Science Engineering Student | MERN Stack Developer | Generative AI Enth
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase"/>
 </p>
 
-### AI / Machine Learning
+### AI / ML
 
 <p>
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow"/>
 </p>
 
 <p>
-
 Generative AI • LangChain • Hugging Face • RAG • Streamlit
-
 </p>
 
 ### Cloud & Deployment
@@ -67,12 +66,4 @@ Generative AI • LangChain • Hugging Face • RAG • Streamlit
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode"/>
-</p>
-
----
-
-<p align="center">
-
-⭐ Thanks for visiting my profile ⭐
-
 </p>
